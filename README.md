@@ -1,4 +1,4 @@
-# Tarea_NonLinear
+# pronostico-demanda
 
 Pronóstico de ventas de 5 productos (A a E) para los meses de junio, julio y agosto de 2025. Se usan 53 meses de historia, de enero 2021 a mayo 2025.
 
